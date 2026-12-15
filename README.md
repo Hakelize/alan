@@ -1,6 +1,6 @@
-# Comai
+# Alan
 
-Comai is a privacy-first, voice-driven personal AI companion app built natively for Android. It understands a user's daily context—including routines, personal schedules, and device activity—to provide helpful assistance without needing repetitive instructions. All core intelligence, personal memories, and schedules run locally on the physical device without relying on cloud servers.
+Alan is a privacy-first, voice-driven personal AI companion app built natively for Android. It understands a user's daily context—including routines, personal schedules, and device activity—to provide helpful assistance without needing repetitive instructions. All core intelligence, personal memories, and schedules run locally on the physical device without relying on cloud servers.
 
 ---
 
@@ -34,7 +34,7 @@ Comai is a privacy-first, voice-driven personal AI companion app built natively 
 
 ---
 
-## How Comai Works
+## How Alan Works
 
 ```text
 User (Voice or Text)
@@ -87,7 +87,7 @@ Output Action (Android TTS Voice Readout / Chat UI / Alarm & Notification)
 - Female-specific Menstrual Cycle tracking card and local calculator.
 - Multilingual voice support across 6 Indian and English language profiles.
 - Digital activity intelligence (screen time, top apps, awake/inactive state detection).
-- Unified Room SQLite database (`comai_core_db`) for profiles, daily logs, personal memories, and proactive events.
+- Unified Room SQLite database (`Alan_core_db`) for profiles, daily logs, personal memories, and proactive events.
 - Device capability audit dashboard covering 20 platform features.
 
 ### Partially Implemented:
